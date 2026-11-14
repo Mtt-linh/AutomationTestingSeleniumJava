@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Rise Suite" verbose="1">
+	<test name="Rise Testcases">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="autotest.testcases.RiseTestcases"></class>
+		</classes>
+	</test>
+</suite>
