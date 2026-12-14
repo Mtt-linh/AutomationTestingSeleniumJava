@@ -113,12 +113,16 @@ public class CommonPage {
 	}
 
 	public WebElement waitForElementVisible(By locator) {
-
+		if (this.wait == null) {
+			this.wait = new WebDriverWait(driver, Duration.ofMillis(DEFAULT_TIMEOUT));
+		}
 		return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
 	}
 
 	public WebElement waitForElementClickable(By locator) {
-
+		if (this.wait == null) {
+			this.wait = new WebDriverWait(driver, Duration.ofMillis(DEFAULT_TIMEOUT));
+		}
 		return wait.until(ExpectedConditions.elementToBeClickable(locator));
 
 	}
